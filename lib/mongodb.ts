@@ -1,6 +1,6 @@
 import { MongoClient, type Db } from "mongodb"
 
-const uri = "mongodb+srv://danyalansari69840:123123dA@cluster0.di6sae0.mongodb.net/"
+const uri = process.env.MongoDB_URI as string
 const options = {}
 
 let client: MongoClient
